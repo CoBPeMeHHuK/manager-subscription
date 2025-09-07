@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary Meta Tags -->
+    <title>Subscriptions Manager - Управление подписками</title>
+    <meta name="title" content="Subscriptions Manager - Управление подписками" />
+    <meta name="description" content="Простое и удобное приложение для управления подписками на различные сайты и сервисы" />
+    <meta name="keywords" content="подписки, управление, менеджер, сайты, сервисы" />
+    <meta name="author" content="Subscriptions Manager" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://subscriptions-manager.app/" />
+    <meta property="og:title" content="Subscriptions Manager - Управление подписками" />
+    <meta property="og:description" content="Простое и удобное приложение для управления подписками на различные сайты и сервисы" />
+    <meta property="og:image" content="/og-image.png" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://subscriptions-manager.app/" />
+    <meta property="twitter:title" content="Subscriptions Manager - Управление подписками" />
+    <meta property="twitter:description" content="Простое и удобное приложение для управления подписками на различные сайты и сервисы" />
+    <meta property="twitter:image" content="/og-image.png" />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    
+    <!-- Theme -->
+    <meta name="theme-color" content="#3b82f6" />
+    <meta name="msapplication-TileColor" content="#3b82f6" />
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="/src/main.ts" as="script" />
+    <link rel="preload" href="/src/style.css" as="style" />
+    
+    <!-- DNS prefetch for external resources -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com" />
+    
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+    
+    <!-- Critical CSS inline (will be added by build process) -->
+    <style>
+      /* Critical CSS for initial render */
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        background-color: #f8fafc;
+        color: #1e293b;
+      }
+      
+      #app {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+      
+      /* Loading spinner */
+      .loading {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-size: 18px;
+        color: #64748b;
+      }
+      
+      .spinner {
+        width: 40px;
+        height: 40px;
+        border: 4px solid #e2e8f0;
+        border-top: 4px solid #3b82f6;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin-right: 12px;
+      }
+      
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <!-- Loading fallback -->
+      <div class="loading">
+        <div class="spinner"></div>
+        Загрузка приложения...
+      </div>
+    </div>
+    
+    <!-- Main application script -->
+    <script type="module" src="/src/main.ts"></script>
+    
+    <!-- Service Worker registration (for PWA features) -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then((registration) => {
+              // Service Worker registered successfully
+            })
+            .catch((registrationError) => {
+              // Service Worker registration failed
+            });
+        });
+      }
+    </script>
+  </body>
+</html>

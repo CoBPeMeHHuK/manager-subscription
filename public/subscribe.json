@@ -1,0 +1,92 @@
+[
+  {
+    "site": "World Geography Quiz",
+    "description": "Test your world geography skills.",
+    "image": "/images/image-1.webp",
+    "subscribed": true
+  },
+  {
+    "site": "Trivia Game",
+    "description": "Test your knowledge with our fun and challenging quiz game! Compete with friends and see who knows more.",
+    "image": "/images/image-2.webp",
+    "subscribed": true
+  },
+  {
+    "site": "Song Quiz",
+    "description": "Guess the song from short clips.",
+    "image": "/images/image-3.webp",
+    "subscribed": true
+  },
+  {
+    "site": "Film Quiz",
+    "description": "Identify films from iconic scenes.",
+    "image": "/images/image-4.webp",
+    "subscribed": true
+  },
+  {
+    "site": "Historical Knowledge Quiz",
+    "description": "Challenge your historical knowledge.",
+    "image": "/images/image-5.webp",
+    "subscribed": false
+  },
+  {
+    "site": "Sports Quiz",
+    "description": "Answer questions on various sports.",
+    "image": "/images/image-6.webp",
+    "subscribed": false
+  },
+  {
+    "site": "Science Quiz",
+    "description": "Prove your science smarts.",
+    "image": "/images/image-7png.webp",
+    "subscribed": false
+  },
+  {
+    "site": "Music Quiz",
+    "description": "Test your music knowledge with our comprehensive quiz.",
+    "image": "/images/image-1.webp",
+    "subscribed": true
+  },
+  {
+    "site": "Art Quiz",
+    "description": "Identify famous artworks and artists.",
+    "image": "/images/image-2.webp",
+    "subscribed": false
+  },
+  {
+    "site": "Literature Quiz",
+    "description": "Challenge your knowledge of classic and modern literature.",
+    "image": "/images/image-3.webp",
+    "subscribed": true
+  },
+  {
+    "site": "Technology Quiz",
+    "description": "Test your knowledge of modern technology and innovations.",
+    "image": "/images/image-4.webp",
+    "subscribed": false
+  },
+  {
+    "site": "Cooking Quiz",
+    "description": "Identify ingredients and cooking techniques.",
+    "image": "/images/image-5.webp",
+    "subscribed": true
+  },
+  {
+    "site": "Nature Quiz",
+    "description": "Test your knowledge of plants, animals, and natural phenomena.",
+    "image": "/images/image-6.webp",
+    "subscribed": false
+  },
+  {
+    "site": "Space Quiz",
+    "description": "Explore the cosmos with our space knowledge quiz.",
+    "image": "/images/image-7png.webp",
+    "subscribed": true
+  },
+  {
+    "site": "Language Quiz",
+    "description": "Test your knowledge of world languages and linguistics.",
+    "image": "/images/image-1.webp",
+    "subscribed": false
+  }
+]
